@@ -73,14 +73,15 @@ armónica y la documentación. En `NOTICE.md` queda escrito con claridad que
 
 ## Estado
 
-Repositorio git local listo, con commit inicial y ambas suites en verde (18
-pruebas Python —22 casos de conformidad entre ellas— y 37 pruebas Node).
-Además se comprobó que las dos librerías reproducen la salida del emulador
-original en los 21 módulos convertidos de Kepler usados como referencia.
+Repositorio publicado en GitHub: **https://github.com/NetNatur/rpn-astral**
+(se puede transferir a una organización del grupo cuando se decida). Ambas
+suites en verde (18 pruebas Python —22 casos de conformidad entre ellas— y 37
+pruebas Node) y comprobado que las dos librerías reproducen la salida del
+emulador original en los 21 módulos convertidos de Kepler usados como
+referencia.
 
-Pendiente: crear el remoto en GitHub (cuenta u organización por decidir),
-publicar en npm y PyPI, y avisar o pedir parecer a la familia y a Tito Maciá
-antes de anunciarlo.
+Pendiente: publicar en npm y PyPI, y avisar o pedir parecer a la familia y a
+Tito Maciá antes de anunciarlo.
 
 ## Para sumarse
 

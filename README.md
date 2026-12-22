@@ -3,6 +3,8 @@
 **Intérprete libre del lenguaje de módulos `*.RPN` de Kepler 4.0** —y utilidades
 armónicas— para **Python** y **Node.js**. Licencia MIT.
 
+Repositorio: **https://github.com/NetNatur/rpn-astral**
+
 > Homenaje a **Miguel García Ferrández** (1952–2026), autor de *Kepler* y —junto
 > a Tito Maciá— de *Armon*, y creador del lenguaje con el que se escriben los
 > módulos `.RPN`. Que su manera de escribir interpretaciones astrológicas siga
@@ -48,6 +50,10 @@ Todo esto está detallado en [`NOTICE.md`](NOTICE.md).
 ## Instalación
 
 Aún sin publicar en npm ni PyPI; desde el repositorio:
+
+```bash
+git clone https://github.com/NetNatur/rpn-astral.git
+```
 
 - **Python** (3.9+, sin dependencias): añade `python/src` al `PYTHONPATH` o
   `pip install -e ./python`.

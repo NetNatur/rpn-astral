@@ -17,6 +17,14 @@
   "scripts": {
     "test": "node --test"
   },
+  "homepage": "https://github.com/NetNatur/rpn-astral#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NetNatur/rpn-astral.git"
+  },
+  "bugs": {
+    "url": "https://github.com/NetNatur/rpn-astral/issues"
+  },
   "engines": {
     "node": ">=18"
   },

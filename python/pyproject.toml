@@ -21,5 +21,9 @@ classifiers = [
 ]
 dependencies = []
 
+[project.urls]
+Homepage = "https://github.com/NetNatur/rpn-astral"
+Repository = "https://github.com/NetNatur/rpn-astral"
+
 [tool.setuptools.packages.find]
 where = ["src"]

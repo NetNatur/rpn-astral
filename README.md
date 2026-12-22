@@ -157,7 +157,7 @@ Más en [`docs/armonicos.md`](docs/armonicos.md).
 
 ```
 casos/            carta de ejemplo y casos de conformidad (los mismos para Python y JS)
-docs/             especificación, carta JSON y armónicos
+docs/             especificación, carta JSON, armónicos y documento del proyecto
 python/           paquete rpn_astral (src) y pruebas
 js/               paquete rpn-astral (ESM) y pruebas
 LICENSE           MIT

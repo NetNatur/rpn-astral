@@ -38,9 +38,10 @@ misma salida. Incluye:
 - **No incluye** el formato declarativo de Armon (`.SYN`, `.MOD`, `.DHQ`,
   `.ONI`) ni su interfaz. De armónicos solo hay matemática: posiciones,
   conjunciones y curvas.
-- **No incluye** la tabla de grados de Marga ni la lista de los 72 genios con
-  sus significados: se pasan al intérprete en `Recursos`. (Sí viaja la tabla
-  tradicional de términos egipcios, que es una tabla astrológica clásica.)
+- **No incluye** la tabla de grados de **Margarita Núñez (Marga)**, también
+  fallecida, ni la lista de los 72 genios con sus significados: se pasan al
+  intérprete en `Recursos`. (Sí viaja la tabla tradicional de términos
+  egipcios, que es una tabla astrológica clásica.)
 
 Todo esto está detallado en [`NOTICE.md`](NOTICE.md).
 

@@ -1,9 +1,10 @@
 // tablas.js — tablas y libros que usa el lenguaje, y el objeto Recursos.
 //
-// El paquete NO distribuye los datos de terceros (la tabla de grados de Marga,
-// los 72 genios con sus significados ni los libros de frases de Kepler): se los
-// pasa el usuario a Recursos. Solo viaja incorporada la tabla tradicional de
-// términos egipcios, que necesitan las primitivas de términos y duración.
+// El paquete NO distribuye los datos de terceros (la tabla de grados de Marga
+// —Margarita Núñez—, los 72 genios con sus significados ni los libros de frases
+// de Kepler): se los pasa el usuario a Recursos. Solo viaja incorporada la
+// tabla tradicional de términos egipcios, que necesitan las primitivas de
+// términos y duración.
 
 import { a360 } from './carta.js';
 import { ErrorRPN } from './errores.js';

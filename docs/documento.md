@@ -35,8 +35,9 @@ MIT **no** cubre ni se aplica a:
   redacción propia);
 - **Swiss Ephemeris** ni efemérides: la librería no calcula posiciones, recibe
   la carta en JSON. Así no entra la AGPL de Astrodienst;
-- las **tablas de terceros** (grados/decanatos de Marga, los 72 genios con sus
-  significados): se pasan al intérprete en `Recursos`.
+- las **tablas de terceros** (grados/decanatos de Marga —Margarita Núñez,
+  también fallecida—, los 72 genios con sus significados): se pasan al
+  intérprete en `Recursos`.
 
 Lo que sí viaja: la tabla tradicional de términos egipcios y, por supuesto,
 todo el código del intérprete, la domitud Placidus propia, la matemática

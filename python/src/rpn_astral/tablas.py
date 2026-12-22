@@ -2,7 +2,8 @@
 """Tablas y libros que usa el lenguaje, y el objeto :class:`Recursos`.
 
 El paquete **no distribuye** los datos de terceros (la tabla de grados de
-Marga, los 72 genios con sus significados ni los libros de frases de Kepler).
+Marga, Margarita Núñez, los 72 genios con sus significados ni los libros de
+frases de Kepler).
 Se los pasa el usuario a ``Recursos``. Solo viaja incorporada la tabla
 tradicional de términos egipcios, que necesitan las primitivas de términos y
 duración de la vida.

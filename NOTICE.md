@@ -29,11 +29,11 @@ ejemplos y la documentación originales que forman parte de este repositorio.
 - **Efemérides.** No se incluye Swiss Ephemeris (AGPL o licencia comercial) ni
   ningún otro motor astronómico. La librería no calcula posiciones planetarias:
   recibe la carta ya calculada en un JSON sencillo.
-- **Tablas y libros opcionales.** La tabla de grados/decanatos de Marga, la
-  lista de los 72 genios con sus significados y los libros de frases los aporta
-  el usuario al cargar los recursos. En el paquete solo viaja la tabla de
-  términos egipcios (una tabla astrológica tradicional) necesaria para las
-  primitivas de términos y duración.
+- **Tablas y libros opcionales.** La tabla de grados/decanatos de Marga
+  —Margarita Núñez, también fallecida—, la lista de los 72 genios con sus
+  significados y los libros de frases los aporta el usuario al cargar los
+  recursos. En el paquete solo viaja la tabla de términos egipcios (una tabla
+  astrológica tradicional) necesaria para las primitivas de términos y duración.
 - **Método armónico.** Las técnicas de armónicos y harmogramas pertenecen a la
   tradición astrológica y a la obra de Miguel García y Tito Maciá. rpn-astral
   incluye solo las funciones matemáticas de cálculo (posiciones armónicas y

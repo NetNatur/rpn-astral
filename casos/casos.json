@@ -1,0 +1,359 @@
+{
+ "descripcion": "Casos de conformidad de rpn-astral (misma salida en Python y JS)",
+ "recursos": {
+  "libros": {
+   "demo": "# Demo\n#\nuno\n#\ndos"
+  },
+  "modulos": {
+   "segundo": "$ Segundo\n*Dos\nSegundo.\n"
+  }
+ },
+ "casos": [
+  {
+   "nombre": "parrafo_sin_codigo",
+   "modulo": "$ Saludo\n*Hola\nPrimera línea.\nSegunda línea.\n",
+   "visibles": [
+    {
+     "titulo": "Saludo",
+     "rotulo": "Hola",
+     "texto": [
+      "Primera línea.",
+      "Segunda línea.",
+      ""
+     ]
+    }
+   ],
+   "errores": []
+  },
+  {
+   "nombre": "condicional_cierto",
+   "modulo": "$ Tauro\nSOL SIGNO 2 =\n*Sol en Tauro\nEl Sol está en Tauro.\n",
+   "visibles": [
+    {
+     "titulo": "Tauro",
+     "rotulo": "Sol en Tauro",
+     "texto": [
+      "El Sol está en Tauro.",
+      ""
+     ]
+    }
+   ],
+   "errores": []
+  },
+  {
+   "nombre": "condicional_falso",
+   "modulo": "$ Tauro\nSOL SIGNO 1 =\n*Sol en Tauro\nNo debe salir.\n",
+   "visibles": [],
+   "errores": []
+  },
+  {
+   "nombre": "interpolacion",
+   "modulo": "\\VARS x y\n$ Suma\n3 4 + x STO\nx RCL\n*x\nx vale @x; y vale @y\n",
+   "visibles": [
+    {
+     "titulo": "Suma",
+     "rotulo": "x",
+     "texto": [
+      "x vale 7; y vale 0",
+      ""
+     ]
+    }
+   ],
+   "errores": []
+  },
+  {
+   "nombre": "aritmetica",
+   "modulo": "$ Cuentas\n3 4 + 12 * 84 = 10 3 MOD 1 = AND 2.9 FLOOR 2 = AND 5 2 / 2.5 = AND 3 4 < 1 = AND 2 2 <> 0 = AND 0 NOT 1 = AND\n*Cuentas\nTodo cuadra.\n",
+   "visibles": [
+    {
+     "titulo": "Cuentas",
+     "rotulo": "Cuentas",
+     "texto": [
+      "Todo cuadra.",
+      ""
+     ]
+    }
+   ],
+   "errores": []
+  },
+  {
+   "nombre": "pila",
+   "modulo": "$ Pila\n5 DUP + 10 = 3 4 SWAP - 1 = AND 9 8 POP 9 = AND\n*Pila\nDUP, SWAP y POP.\n",
+   "visibles": [
+    {
+     "titulo": "Pila",
+     "rotulo": "Pila",
+     "texto": [
+      "DUP, SWAP y POP.",
+      ""
+     ]
+    }
+   ],
+   "errores": []
+  },
+  {
+   "nombre": "control_if_else",
+   "modulo": "$ Ramas\n0 IF 111 ELSE 222 ENDIF 222 = 1 IF 111 ELSE 222 ENDIF 111 = AND\n*Ramas\nIF y ELSE bien.\n",
+   "visibles": [
+    {
+     "titulo": "Ramas",
+     "rotulo": "Ramas",
+     "texto": [
+      "IF y ELSE bien.",
+      ""
+     ]
+    }
+   ],
+   "errores": []
+  },
+  {
+   "nombre": "bucle_for",
+   "modulo": "$ Bucle\n0 5 STO\n1 3 9 FOR\n5 RCL 9 RCL + 5 STO\n9 NEXT\n5 RCL 6 =\n*Bucle\nSuma de 1 a 3: 6.\n",
+   "visibles": [
+    {
+     "titulo": "Bucle",
+     "rotulo": "Bucle",
+     "texto": [
+      "Suma de 1 a 3: 6.",
+      ""
+     ]
+    }
+   ],
+   "errores": []
+  },
+  {
+   "nombre": "datos_sol",
+   "modulo": "$ Datos del Sol\nSOL SIGNO 2 = SOL GRADO 10 > AND SOL GRADO 11 < AND SOL LON 40 > AND SOL CASA 7 = AND SOL CASAC 7 = AND SOL DECL 14 > AND SOL VEL 0 > AND SOL RETRO 0 = AND DIURNO AND ASC SIGNO 8 = AND MC SIGNO 5 = AND\n*Datos\nSol en Tauro, casa 7, diurno; Asc Escorpio; MC Leo.\n",
+   "visibles": [
+    {
+     "titulo": "Datos del Sol",
+     "rotulo": "Datos",
+     "texto": [
+      "Sol en Tauro, casa 7, diurno; Asc Escorpio; MC Leo.",
+      ""
+     ]
+    }
+   ],
+   "errores": []
+  },
+  {
+   "nombre": "aspectos",
+   "modulo": "$ Aspectos\nLUNA NODO ASPECTO 180 = SOL VENUS ASPECTO 0 = AND 40 100 SEXTIL 1 = AND 40 130 CUADRATURA 1 = AND 40 100 DIST 60 = AND SOL VENUS DIST 4.3 < AND SOL VENUS MEDIO 42.242 < AND\n*Aspectos\nAspectos y distancias bien.\n",
+   "visibles": [
+    {
+     "titulo": "Aspectos",
+     "rotulo": "Aspectos",
+     "texto": [
+      "Aspectos y distancias bien.",
+      ""
+     ]
+    }
+   ],
+   "errores": []
+  },
+  {
+   "nombre": "dignidades",
+   "modulo": "$ Dignidades\nVENUS DOMICILIO LUNA EXALTACION AND SOL EXALTACION NOT AND SOL REGENTE SIGNO 2 = AND LUNA ELEMENTO 2 = AND LUNA MODALIDAD 2 = AND LUNA FAZ 1 = AND LUNA DIGNIDAD 5 = AND VENUS DIGNIDAD 7 = AND\n*Dignidades\nDignidades bien.\n",
+   "visibles": [
+    {
+     "titulo": "Dignidades",
+     "rotulo": "Dignidades",
+     "texto": [
+      "Dignidades bien.",
+      ""
+     ]
+    }
+   ],
+   "errores": []
+  },
+  {
+   "nombre": "relaciones",
+   "modulo": "$ Relaciones\nSOL VENUS PARALELO LUNA NODO CONTRAPARALELO AND 40.128 139.872 ANTISCIA 1 = AND 30 330 CONTRAANTISCIA 1 = AND\n*Relaciones\nParalelos, antíscias y contraantíscias.\n",
+   "visibles": [
+    {
+     "titulo": "Relaciones",
+     "rotulo": "Relaciones",
+     "texto": [
+      "Paralelos, antíscias y contraantíscias.",
+      ""
+     ]
+    }
+   ],
+   "errores": []
+  },
+  {
+   "nombre": "libre_encuadre",
+   "modulo": "\\VARS a b\n$ Libres\nLUNA LIBRE SOL LIBRE NOT AND\n*Libre\nLa Luna es radical libre y el Sol no.\n$ Encuadre\nSOL ENCUADRE b STO a STO 1\n*@a-@b\nAntes @a y después @b.\n",
+   "visibles": [
+    {
+     "titulo": "Libres",
+     "rotulo": "Libre",
+     "texto": [
+      "La Luna es radical libre y el Sol no."
+     ]
+    },
+    {
+     "titulo": "Encuadre",
+     "rotulo": "Saturno-Venus",
+     "texto": [
+      "Antes Saturno y después Venus.",
+      ""
+     ]
+    }
+   ],
+   "errores": []
+  },
+  {
+   "nombre": "casas_textos",
+   "modulo": "\\VARS t\n$ Casas\n7 CUSPIDE 32 > 7 CUSPIDE 33 < AND\n*Casas\nCúspide 7 en 32 grados.\n$ Texto\nSOL LON LONTXT t STO 1\n*@t\n@t\n",
+   "visibles": [
+    {
+     "titulo": "Casas",
+     "rotulo": "Casas",
+     "texto": [
+      "Cúspide 7 en 32 grados."
+     ]
+    },
+    {
+     "titulo": "Texto",
+     "rotulo": "Tauro 10°07'41\"",
+     "texto": [
+      "Tauro 10°07'41\"",
+      ""
+     ]
+    }
+   ],
+   "errores": []
+  },
+  {
+   "nombre": "kabala",
+   "modulo": "$ Kabala\nSOL ARBOL 7 = SOL LUNA ARCSEG 33281 = AND\n*Kabala\nArbol 7, arco 33281 segundos.\n",
+   "visibles": [
+    {
+     "titulo": "Kabala",
+     "rotulo": "Kabala",
+     "texto": [
+      "Arbol 7, arco 33281 segundos.",
+      ""
+     ]
+    }
+   ],
+   "errores": []
+  },
+  {
+   "nombre": "jones",
+   "modulo": "$ Jones\nMEJ 2 =\n*Jones\nModelo 2 (locomotora).\n",
+   "visibles": [
+    {
+     "titulo": "Jones",
+     "rotulo": "Jones",
+     "texto": [
+      "Modelo 2 (locomotora).",
+      ""
+     ]
+    }
+   ],
+   "errores": []
+  },
+  {
+   "nombre": "dialecto_kepler",
+   "modulo": "!dialecto kepler\n$ Dialecto\n40 100 SEXT 1 = ZERO NOT AND SOL VENUS CUAD NOT AND\n*Kepler\nAlias de Kepler.\n",
+   "visibles": [
+    {
+     "titulo": "Dialecto",
+     "rotulo": "Kepler",
+     "texto": [
+      "Alias de Kepler.",
+      ""
+     ]
+    }
+   ],
+   "errores": []
+  },
+  {
+   "nombre": "frase_libro",
+   "modulo": "$ Frase\n1 \\FRASE demo\n1\n*@frase\n@frase\n",
+   "visibles": [
+    {
+     "titulo": "Frase",
+     "rotulo": "uno",
+     "texto": [
+      "uno",
+      ""
+     ]
+    }
+   ],
+   "errores": []
+  },
+  {
+   "nombre": "sigue_modulo",
+   "modulo": "$ Principal\n*Uno\nPrimero.\n\n\\SIGUE segundo\n",
+   "visibles": [
+    {
+     "titulo": "Principal",
+     "rotulo": "Uno",
+     "texto": [
+      "Primero.",
+      ""
+     ]
+    },
+    {
+     "titulo": "Segundo",
+     "rotulo": "Dos",
+     "texto": [
+      "Segundo.",
+      ""
+     ]
+    }
+   ],
+   "errores": []
+  },
+  {
+   "nombre": "duracion",
+   "modulo": "\\VARS t r p a\n$ Duracion\nSOL LON TERMREG t STO\nSOL LON ALCOCODEN r STO\nSOL LON ALCO_PTS p STO\nSOL LON ALCO_ANIOS a STO\n1\n*@t\nTermino: @t; alcocoden: @r (@p puntos, @a anos).\n",
+   "visibles": [
+    {
+     "titulo": "Duracion",
+     "rotulo": "Mercurio",
+     "texto": [
+      "Termino: Mercurio; alcocoden: Venus (7 puntos, 82 anos).",
+      ""
+     ]
+    }
+   ],
+   "errores": []
+  },
+  {
+   "nombre": "fin_modulo",
+   "modulo": "$ Antes\n*Antes\nVisible.\n\n$$$\n$ Despues\n*Despues\nNo debe salir.\n",
+   "visibles": [
+    {
+     "titulo": "Antes",
+     "rotulo": "Antes",
+     "texto": [
+      "Visible.",
+      ""
+     ]
+    }
+   ],
+   "errores": []
+  },
+  {
+   "nombre": "error_token",
+   "modulo": "$ Bien\n1\n*Bien\nSale.\n\n$ Mal\nXYZ\n*Mal\nNo sale.\n",
+   "visibles": [
+    {
+     "titulo": "Bien",
+     "rotulo": "Bien",
+     "texto": [
+      "Sale.",
+      ""
+     ]
+    }
+   ],
+   "errores": [
+    "Parrafo de la linea 6: linea 7: no conozco el token 'XYZ'"
+   ]
+  }
+ ]
+}

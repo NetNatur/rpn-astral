@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rpn-astral"
+version = "0.1.0"
+description = "Intérprete libre del lenguaje de módulos .RPN de Kepler (homenaje a Miguel García Ferrández)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "RPN Astral contributors" }]
+keywords = ["astrologia", "astrology", "kepler", "rpn", "armonicos",
+            "interprete", "lenguaje"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Natural Language :: Spanish",
+    "Topic :: Scientific/Engineering :: Astronomy",
+]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]

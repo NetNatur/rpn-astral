@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+.venv-*/
+
+# Node
+node_modules/
+npm-debug.log
+
+# Datos privados que no deben subirse (tablas y libros de terceros)
+datos-locales/
+*.private
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Zwork (entorno de trabajo local)
+.zwork/

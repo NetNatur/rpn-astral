@@ -1,0 +1,316 @@
+{
+ "nombre": "Carta de ejemplo",
+ "sexo": "V",
+ "diurno": true,
+ "armc": 130.57219568047236,
+ "eps": 23.443226049540215,
+ "asc": 212.1338697092322,
+ "mc": 128.1525346122854,
+ "lat": 40.4,
+ "cuspidas": [
+  212.1338697092322,
+  240.52366475170675,
+  273.08892031918145,
+  308.1525346122854,
+  341.2218123898406,
+  9.241183959386774,
+  32.13386970923216,
+  60.52366475170675,
+  93.08892031918145,
+  128.1525346122854,
+  161.2218123898406,
+  189.24118395938677
+ ],
+ "factores": {
+  "SOL": {
+   "longitud": 40.127918657269525,
+   "latitud": 2.1253167928345933e-05,
+   "declinacion": 14.856963407283674,
+   "velocidad": 0.9709991838171081,
+   "retro": false
+  },
+  "LUNA": {
+   "longitud": 49.37261420661158,
+   "latitud": 0.024087468898039213,
+   "declinacion": 17.59763319187273,
+   "velocidad": 13.060861354677682,
+   "retro": false
+  },
+  "MERCURIO": {
+   "longitud": 48.14504617316275,
+   "latitud": 1.6442300271682266,
+   "declinacion": 18.815913614367695,
+   "velocidad": -0.4400308305504367,
+   "retro": true
+  },
+  "VENUS": {
+   "longitud": 44.35556518388687,
+   "latitud": -0.6251033853601605,
+   "declinacion": 15.551698787709597,
+   "velocidad": 1.2338940678949015,
+   "retro": false
+  },
+  "MARTE": {
+   "longitud": 87.5676631780485,
+   "latitud": 1.2865528488273443,
+   "declinacion": 24.70717599050923,
+   "velocidad": 0.6279759632618085,
+   "retro": false
+  },
+  "JUPITER": {
+   "longitud": 172.34352739994094,
+   "latitud": 1.4861392102291526,
+   "declinacion": 4.403619963751618,
+   "velocidad": -0.05492258247051955,
+   "retro": true
+  },
+  "SATURNO": {
+   "longitud": 253.19294559439018,
+   "latitud": 1.8648703261948623,
+   "declinacion": -20.535527170538053,
+   "velocidad": -0.05552297509671199,
+   "retro": true
+  },
+  "URANO": {
+   "longitud": 123.04983418167573,
+   "latitud": 0.608798995768754,
+   "declinacion": 20.071815477545613,
+   "velocidad": 0.018137666736215755,
+   "retro": false
+  },
+  "NEPTUNO": {
+   "longitud": 210.98782962811907,
+   "latitud": 1.8060464113093877,
+   "declinacion": -10.12602668696785,
+   "velocidad": -0.026903312625022234,
+   "retro": true
+  },
+  "PLUTON": {
+   "longitud": 147.94438832623348,
+   "latitud": 11.278662415645153,
+   "declinacion": 22.737475646050246,
+   "velocidad": -0.004369330878478417,
+   "retro": true
+  },
+  "NODO": {
+   "longitud": 229.63351390509592,
+   "latitud": 0.0,
+   "declinacion": -17.645172282582955,
+   "velocidad": -0.00011915758484989909,
+   "retro": true
+  },
+  "QUIRON": {
+   "longitud": 317.18141088953803,
+   "latitud": 6.673255239516202,
+   "declinacion": -9.320503918955362,
+   "velocidad": 0.023820702168876325,
+   "retro": false
+  }
+ },
+ "partes": {
+  "FORTUNA": {
+   "longitud": 221.37856525857424,
+   "declinacion": -15.247241286614944
+  },
+  "COMERCIO": {
+   "longitud": 220.1509972251254,
+   "declinacion": -14.86420524140508
+  },
+  "AMOR": {
+   "longitud": 216.3615162358495,
+   "declinacion": -13.64295509761579
+  },
+  "PASION": {
+   "longitud": 259.5736142300112,
+   "declinacion": -23.033615458984336
+  },
+  "EXPANSION": {
+   "longitud": 344.3494784519036,
+   "declinacion": -6.161133149037512
+  },
+  "PADREVICT": {
+   "longitud": 65.19889664635286,
+   "declinacion": 21.170661843051967
+  },
+  "CATASTROFE": {
+   "longitud": 295.0557852336384,
+   "declinacion": -21.124871972814564
+  },
+  "TRAICION": {
+   "longitud": 22.993780680081784,
+   "declinacion": 8.94050516218447
+  },
+  "ORGANIZACION": {
+   "longitud": 319.95033937819613,
+   "declinacion": -14.832301671289708
+  },
+  "ESPIRITU": {
+   "longitud": 202.88917415989013,
+   "declinacion": -8.9017109245059
+  },
+  "FEVIAJES": {
+   "longitud": 210.90630167578334,
+   "declinacion": -11.791151720686432
+  },
+  "HIJAS": {
+   "longitud": 207.11682068650745,
+   "declinacion": -10.447705805400535
+  },
+  "ENCAMARSE": {
+   "longitud": 250.3289186806691,
+   "declinacion": -22.000979157222357
+  },
+  "HIJOSVARON": {
+   "longitud": 335.10478290256157,
+   "declinacion": -9.641032872247102
+  },
+  "PROFESION": {
+   "longitud": 55.95420109701081,
+   "declinacion": 19.24732153848275
+  },
+  "MUERTE": {
+   "longitud": 223.28492025432732,
+   "declinacion": -15.829157192118467
+  },
+  "ESCLAVITUD": {
+   "longitud": 217.1509187319569,
+   "declinacion": -13.902019962282194
+  },
+  "LIBERALIDAD": {
+   "longitud": 204.11674219333898,
+   "declinacion": -9.355308301022157
+  },
+  "SIRVIENTES": {
+   "longitud": 213.36143774268103,
+   "declinacion": -12.637372476644357
+  },
+  "HABIMANUAL": {
+   "longitud": 208.3443887199563,
+   "declinacion": -10.887584364573542
+  },
+  "ENTENDIMIENT": {
+   "longitud": 251.55648671411794,
+   "declinacion": -22.17306631824398
+  },
+  "CONSEJOS": {
+   "longitud": 336.33235093601036,
+   "declinacion": -9.189788692579068
+  },
+  "APUROS": {
+   "longitud": 57.1817691304596,
+   "declinacion": 19.53256467864908
+  },
+  "AMORPURO": {
+   "longitud": 207.90622318261484,
+   "declinacion": -10.73107170151895
+  },
+  "MADRE": {
+   "longitud": 217.1509187319569,
+   "declinacion": -13.902019962282194
+  },
+  "ENCUENTROS": {
+   "longitud": 215.92335069850805,
+   "declinacion": -13.49813984379671
+  },
+  "DESEOSFEME": {
+   "longitud": 255.3459677033938,
+   "declinacion": -22.637459900111025
+  },
+  "ADULACION": {
+   "longitud": 340.12183192528624,
+   "declinacion": -7.774470405254899
+  },
+  "AGRICULTURA": {
+   "longitud": 60.97125011973549,
+   "declinacion": 20.356602556640205
+  },
+  "MATRIMONIO": {
+   "longitud": 199.9121742345775,
+   "declinacion": -7.7873101816993655
+  },
+  "ACECHO": {
+   "longitud": 164.6941251884532,
+   "declinacion": 6.028240720716361
+  },
+  "REALEZA": {
+   "longitud": 173.93882073779525,
+   "declinacion": 2.407593908274464
+  },
+  "INTERCAMBIOS": {
+   "longitud": 172.7112527043464,
+   "declinacion": 2.8931709386337943
+  },
+  "JUEGO": {
+   "longitud": 168.92177171507052,
+   "declinacion": 4.384231208994599
+  },
+  "DISCORDIA": {
+   "longitud": 296.9097339311246,
+   "declinacion": -20.778876523126208
+  },
+  "PARTE38": {
+   "longitud": 17.75915212557385,
+   "declinacion": 6.9698934763459865
+  },
+  "PRESAGIOS": {
+   "longitud": 79.91826096656078,
+   "declinacion": 23.0601407131236
+  },
+  "PARTE40": {
+   "longitud": 89.16295651590283,
+   "declinacion": 23.44057477129631
+  },
+  "PARTE41": {
+   "longitud": 87.93538848245399,
+   "declinacion": 23.427098271100732
+  },
+  "PARTE42": {
+   "longitud": 84.1459074931781,
+   "declinacion": 23.313716961342863
+  },
+  "HIJOS": {
+   "longitud": 127.35800548733974,
+   "declinacion": 18.434906565047214
+  },
+  "SABIDURIA": {
+   "longitud": 292.98328790368146,
+   "declinacion": -21.485092215969416
+  },
+  "HERENCIA": {
+   "longitud": 8.313538321453592,
+   "declinacion": 3.2976863828615084
+  },
+  "PRESTAMOS": {
+   "longitud": 7.085970288004745,
+   "declinacion": 2.8130326995708628
+  },
+  "ESPERANZA": {
+   "longitud": 3.296489298728858,
+   "declinacion": 1.3108667785850039
+  },
+  "INFORTUNIO": {
+   "longitud": 46.508587292890496,
+   "declinacion": 16.775600878073462
+  },
+  "HERMANOS": {
+   "longitud": 131.28445151478294,
+   "declinacion": 17.3948062978435
+  },
+  "BIENES": {
+   "longitud": 280.31400706099794,
+   "declinacion": -23.042360854228196
+  },
+  "DIVORCIO": {
+   "longitud": 224.35556518388688,
+   "declinacion": -16.148846828636334
+  },
+  "VIAJETIERRA": {
+   "longitud": 255.85017582180208,
+   "declinacion": -22.691527281027028
+  },
+  "ENEMIGOSPR": {
+   "longitud": 357.0194884847321,
+   "declinacion": -1.1853170222078335
+  }
+ }
+}

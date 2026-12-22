@@ -1,0 +1,34 @@
+{
+  "name": "rpn-astral",
+  "version": "0.1.0",
+  "description": "Intérprete libre del lenguaje de módulos .RPN de Kepler y utilidades armónicas (homenaje a Miguel García Ferrández)",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./carta": "./src/carta.js",
+    "./armonicos": "./src/armonicos.js",
+    "./tablas": "./src/tablas.js"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "astrologia",
+    "astrology",
+    "kepler",
+    "rpn",
+    "armonicos",
+    "interprete",
+    "lenguaje"
+  ],
+  "license": "MIT",
+  "author": "RPN Astral contributors"
+}

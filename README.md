@@ -22,8 +22,10 @@ misma salida. Incluye:
 - Las **primitivas de carta**: factores, partes, signos, casas, aspectos,
   dignidades, recepciones, antíscidas, figuras `ESTRUC`, Jones `MEJ`, términos,
   alcocoden y divisores, etc.
-- Las **funciones armónicas**: punto armónico, conjunción armónica y las curvas
-  de harmograma (`suave`, `vector`, `triangular`, `energia`, `barbault`).
+- Las **funciones armónicas**: punto armónico, conjunción armónica, curvas de
+  harmograma (`suave`, `vector`, `triangular`, `energia`, `barbault`), muestreo
+  de posiciones por fechas (con proveedor propio: Moira, Meeus…) y dibujo en
+  SVG (Python y Node) o canvas (Node).
 - Una **carta JSON** sin dependencias astronómicas: la librería no calcula
   posiciones planetarias, las recibe ya calculadas.
 
@@ -158,10 +160,12 @@ Todos los datos de terceros los aporta el usuario; el paquete no los incluye.
 ## Armónicos
 
 ```python
-from rpn_astral import punto_armonico, curva, calcular_curvas
+from rpn_astral import punto_armonico, curva, muestrear_posiciones, svg_harmograma
 
 punto_armonico(40.0, 4)            # 160.0
 curva([{"Sol": 40.0, "Luna": 60.0, ...}], 4, "suave")
+# armonicos u.harmograma: filas = muestrear_posiciones(jd, dias, leer_longitudes)
+# svg_harmograma(curvas) -> texto SVG
 ```
 
 Más en [`docs/armonicos.md`](docs/armonicos.md).

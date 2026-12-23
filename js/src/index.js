@@ -11,8 +11,10 @@ export {
 export { modelo_jones } from './jones.js';
 export * as armonicos from './armonicos.js';
 export {
-  punto_armonico, carta_armonica, diferencia_armonica, conjuncion_armonica,
-  curva, calcular_curvas,
+  PLANETAS, ONDAS, COLORES, punto_armonico, carta_armonica, diferencia_armonica,
+  conjuncion_armonica, curva, calcular_curvas, fechas_jd,
+  muestrear_posiciones, calcular_harmograma, posiciones_con_motor,
+  calcular_harmograma_motor, dibujar, svg_harmograma,
 } from './armonicos.js';
 export {
   Pila, Contexto, ejecutar_tokens, ejecutar_linea, partir_parrafos,

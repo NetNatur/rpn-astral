@@ -44,7 +44,7 @@ todo el código del intérprete, la domitud Placidus propia, la matemática
 armónica y la documentación. En `NOTICE.md` queda escrito con claridad que
 *Kepler*, *Armon*, *Argus* y *XLI* son nombres ajenos y que no hay afiliación.
 
-## Alcance de la versión 0.1.0
+## Alcance de la versión 0.2.0
 
 **Dentro:**
 
@@ -54,8 +54,10 @@ armónica y la documentación. En `NOTICE.md` queda escrito con claridad que
 - Primitivas de carta: factores, partes, signos, casas (por domitud y por
   cúspides), aspectos, dignidades, recepciones, antíscidas, `ENCUADRE`,
   `LIBRE`, figuras `ESTRUC3…6`, Jones `MEJ`, términos, alcocoden y divisores.
-- Funciones armónicas: punto y carta armónica, conjunción armónica, curvas de
-  harmograma (`suave`, `vector`, `triangular`, `energia`, `barbault`).
+- Armónicos y harmogramas: punto y carta armónica, conjunción armónica, curvas
+  (`suave`, `vector`, `triangular`, `energia`, `barbault`), muestreo de
+  posiciones por fechas con proveedor propio (Moira, Meeus…), dibujo en SVG
+  (Python y Node) y en canvas (Node).
 - Carta JSON compacta (y el formato de volcado antiguo, por compatibilidad),
   con domitud Placidus calculada sin dependencias (error < 3·10⁻⁷ ° frente a
   Swiss en la carta de prueba).
@@ -75,10 +77,10 @@ armónica y la documentación. En `NOTICE.md` queda escrito con claridad que
 
 - **GitHub**: https://github.com/NetNatur/rpn-astral (se puede transferir a una
   organización del grupo cuando se decida).
-- **npm**: `rpn-astral@0.1.0` publicado — https://www.npmjs.com/package/rpn-astral
+- **npm**: `rpn-astral@0.2.0` publicado — https://www.npmjs.com/package/rpn-astral
 - **PyPI**: pendiente de subir (los paquetes están construidos y comprobados).
-- Pruebas en verde: 18 pruebas Python (22 casos de conformidad entre ellas) y
-  37 pruebas Node; comprobado que las dos librerías reproducen la salida del
+- Pruebas en verde: 26 pruebas Python (22 casos de conformidad entre ellas) y
+  44 pruebas Node; comprobado que las dos librerías reproducen la salida del
   emulador original en los 21 módulos convertidos de Kepler usados como
   referencia.
 

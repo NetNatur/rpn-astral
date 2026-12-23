@@ -1,6 +1,6 @@
 {
   "name": "rpn-astral",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Intérprete libre del lenguaje de módulos .RPN de Kepler y utilidades armónicas (homenaje a Miguel García Ferrández)",
   "type": "module",
   "main": "./src/index.js",

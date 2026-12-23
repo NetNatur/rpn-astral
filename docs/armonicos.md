@@ -7,7 +7,7 @@ La astrología armónica, que **Tito Maciá y Miguel García** sistematizaron en
 se construyen las cartas armónicas y los **harmogramas**, curvas que miden la
 "intensidad" de un armónico a lo largo del tiempo o de una serie de cartas.
 
-`rpn-astral` incluye de esto **solo la matemática**: ni textos, ni modelos
+`rpn-astral` incluye de esto **la matemática y el dibujo**: ni textos, ni modelos
 originales, ni el formato declarativo de Armon (`.SYN`, `.MOD`, `.DHQ`, `.ONI`).
 Las cuentas son las mismas en Python y en Node.
 
@@ -76,11 +76,92 @@ Parámetros:
 - `onda`: una de la tabla (otra lanza `ValueError` / `Error`).
 - `orbe`: ancho del perfil en grados (por defecto 8).
 
+## Muestreo de posiciones (sin efemérides propias)
+
+La librería **no calcula posiciones planetarias**. Para hacer un harmograma de
+unos días se le pasa un **proveedor**: una función que devuelve, para un día
+juliano, la longitud de los diez planetas. Puede apoyarse en Meeus, en Moira
+(p. ej. su servidor REST) o en el motor de Nucleus.
+
+```python
+from rpn_astral import fechas_jd, muestrear_posiciones, calcular_harmograma
+
+def leer_longitudes(jd):
+    # Aquí va vuestro motor (Meeus, Moira...); debe devolver los 10 planetas.
+    return {"Sol": 40.1, "Luna": 49.4, "Mercurio": 48.1, "Venus": 44.4,
+            "Marte": 87.6, "Jupiter": 172.3, "Saturno": 253.2, "Urano": 123.0,
+            "Neptuno": 211.0, "Pluton": 147.9}
+
+filas = muestrear_posiciones(jd_inicio=2460000.5, dias=7, leer_longitudes=leer_longitudes,
+                             por_dia=36)          # 252 filas {"jd", "Luna", ..., "Pluton"}
+res = calcular_harmograma(filas, {"onda": "suave", "orbe": 8})
+# res == {"posiciones": filas, "curvas": {1: [...], ..., 12: [...]}, "n": 252}
+```
+
+- `fechas_jd(jd_inicio, dias, por_dia=36)` → lista de días julianos
+  equiespaciados: `n = max(2, round(dias * por_dia))` muestras, extremos
+  incluidos.
+- `muestrear_posiciones(jd_inicio, dias, leer_longitudes, por_dia=36)` → filas
+  `{"jd": ..., "Luna": ..., ..., "Pluton": ...}`. El proveedor puede devolver
+  los nombres españoles o las claves cortas (`e`, `l`, `h`…); si falta un
+  planeta, lanza `KeyError`.
+
+En **Node** `muestrear_posiciones` es asíncrona (acepta proveedores síncronos o
+que devuelvan promesa):
+
+```js
+import { muestrear_posiciones, calcular_harmograma } from 'rpn-astral';
+
+const filas = await muestrear_posiciones(jdInicio, 7, async (jd) => {
+  // p. ej. una petición al servidor de Moira o una función Meeus
+  return { Sol: 40.1, Luna: 49.4, /* ... */ };
+}, 36);
+const { curvas, n } = calcular_harmograma(filas, { onda: 'suave', orbe: 8 });
+```
+
+### Con el motor de Nucleus (JS)
+
+`posiciones_con_motor(motor, tjd, opciones)` acepta un motor con la superficie
+del de Nucleus Astral (`motor.swe.calc(jd, cuerpo, {flags}) → {longitude}`, y
+opcionalmente `motor.swe.calcLote`) y muestrea la ventana:
+
+```js
+import { posiciones_con_motor, calcular_harmograma_motor } from 'rpn-astral';
+
+const res = await calcular_harmograma_motor(motor, tjdNatal, {
+  dias: 7, ndp: 36, onda: 'suave', orbe: 8, anio: 2026,
+});
+// res = { posiciones: [...], curvas: {...}, n: 252 }
+```
+
+`tjd` es el día juliano de la carta (centro de la ventana si no se da
+`tjdInicio`). El motor puede ser el de Nucleus (Meeus/VSOP87) o cualquier
+objeto con esa misma superficie (p. ej. un adaptador al servidor REST de Moira).
+
+## Dibujo
+
+**SVG (Python y Node)**: `svg_harmograma(curvas, opciones)` devuelve el dibujo
+como texto SVG, sin dependencias. Opciones: `ancho` (1200), `alto` (620),
+`margen` (30), `colores` (`COLORES`), `fondo` (`#ffffff`), `rejilla`
+(`#ececec`), `grosor` (1.4).
+
+```python
+from rpn_astral import svg_harmograma
+open("harmograma.svg", "w", encoding="utf-8").write(svg_harmograma(res["curvas"]))
+```
+
+**Canvas (Node/navegador)**: `dibujar(canvas, curvas, opciones)` pinta sobre un
+canvas 2D y devuelve `{ maxv, nPuntos, activos }` — es el mismo dibujo que usa
+la pestaña Harmogramas de Nucleus. `COLORES` trae la paleta clásica de los
+armónicos 1–12.
+
 ## Notas
 
-- Las posiciones se pasan ya calculadas; si la serie viene de cartas a lo largo
-  de un tiempo, el motor astronómico es cosa de quien llama (el proyecto original
-  usaba Swiss Ephemeris, que aquí no se incluye).
+- Las posiciones se pasan ya calculadas (o se muestrean con vuestro proveedor).
+  El proyecto evita Swiss Ephemeris por su licencia: la elección prevista es
+  Meeus o Moira, pero cualquier motor sirve mientras devuelva las longitudes.
 - El resultado es simétrico en el orden de los pares y no depende de la longitud
   absoluta, solo de las diferencias: es la misma idea que usan los harmogramas
   clásicos.
+- Datos y colores son los mismos en Python y en Node; las pruebas de ambas
+  suites cubren el muestreo, el cálculo y el SVG.

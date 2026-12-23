@@ -49,18 +49,24 @@ Todo esto está detallado en [`NOTICE.md`](NOTICE.md).
 
 ## Instalación
 
-Aún sin publicar en npm ni PyPI; desde el repositorio:
+- **Node.js** (18+, ESM, sin dependencias), publicado en npm:
 
-```bash
-git clone https://github.com/NetNatur/rpn-astral.git
-```
+  ```bash
+  npm install rpn-astral
+  ```
 
-- **Python** (3.9+, sin dependencias): añade `python/src` al `PYTHONPATH` o
-  `pip install -e ./python`.
-- **Node.js** (18+, ESM, sin dependencias): importa `./js/src/index.js` o
-  `npm install ./js`.
+- **Python** (3.9+, sin dependencias): aún sin publicar en PyPI; desde el
+  repositorio:
 
-El nombre previsto en ambos registros es **`rpn-astral`**.
+  ```bash
+  git clone https://github.com/NetNatur/rpn-astral.git
+  pip install -e ./rpn-astral/python
+  ```
+
+  (o añade `python/src` al `PYTHONPATH`).
+
+El nombre en ambos registros es **`rpn-astral`**; la subida a PyPI queda
+pendiente.
 
 ## Uso rápido
 

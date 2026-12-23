@@ -73,15 +73,16 @@ armónica y la documentación. En `NOTICE.md` queda escrito con claridad que
 
 ## Estado
 
-Repositorio publicado en GitHub: **https://github.com/NetNatur/rpn-astral**
-(se puede transferir a una organización del grupo cuando se decida). Ambas
-suites en verde (18 pruebas Python —22 casos de conformidad entre ellas— y 37
-pruebas Node) y comprobado que las dos librerías reproducen la salida del
-emulador original en los 21 módulos convertidos de Kepler usados como
-referencia.
+- **GitHub**: https://github.com/NetNatur/rpn-astral (se puede transferir a una
+  organización del grupo cuando se decida).
+- **npm**: `rpn-astral@0.1.0` publicado — https://www.npmjs.com/package/rpn-astral
+- **PyPI**: pendiente de subir (los paquetes están construidos y comprobados).
+- Pruebas en verde: 18 pruebas Python (22 casos de conformidad entre ellas) y
+  37 pruebas Node; comprobado que las dos librerías reproducen la salida del
+  emulador original en los 21 módulos convertidos de Kepler usados como
+  referencia.
 
-Pendiente: publicar en npm y PyPI, y avisar o pedir parecer a la familia y a
-Tito Maciá antes de anunciarlo.
+El aviso a la familia y a Tito Maciá se lleva a través de astrologica.ning.com.
 
 ## Para sumarse
 
